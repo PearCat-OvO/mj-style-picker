@@ -1,0 +1,6 @@
+interface:
+  display_name: "MJ 画风选择"
+  short_description: "生图前展示六种画风与八张参考图，按编号沿用画风或生成 MJ 提示词"
+  default_prompt: "用 $mj-style-picker 显示画风图卡，让我选好画风再生图。"
+policy:
+  allow_implicit_invocation: true
